@@ -1,5 +1,6 @@
 import { useRef } from "react";
 
+
 const Cardinfo = () => {
   const nameRef = useRef<HTMLInputElement | null>(null);
   const numberRef = useRef<HTMLInputElement | null>(null);
@@ -7,7 +8,7 @@ const Cardinfo = () => {
   const yyRef = useRef<HTMLInputElement | null>(null);
   const cvcRef = useRef<HTMLInputElement | null>(null);
 
-  const regex = {
+    const regex = {
     name: /^[a-zA-Z\s]{2,30}$/,          
     number: /^(\d{4} ?){3}\d{4}$/,      
     mm: /^(0[1-9]|1[0-2])$/,              
